@@ -1,0 +1,2 @@
+# Lexalatro
+Scrabble rules
